@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="太晶战术图鉴">
   <meta name="description" content="专为《宝可梦 朱／紫》设计的属性克制、太晶、特性、招式和努力值计算工具。">
-  <title>太晶战术图鉴 · 朱／紫 V1.2.8</title>
+  <title>太晶战术图鉴 · 朱／紫 V1.2.9</title>
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -644,6 +644,27 @@ button:focus-visible, input:focus-visible, select:focus-visible {outline:3px sol
 /* V1.2.8 raid layout: no nested chips; explicit rows and flexible labels. */
 .raid8-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;align-items:start;margin:10px 0}.raid8-grid>div{min-width:0}.raid8-move{min-width:0;border:1px solid #d7e2ef;background:white;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;line-height:1.5;color:#203958}.raid8-move>strong{font-size:16px;overflow-wrap:anywhere}.raid8-move-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}.raid8-move .type{position:static;display:inline-flex;flex:none;min-width:0;gap:4px;padding:5px 8px}.raid8-move .type .sv-type-symbol{width:22px;height:22px;flex:0 0 22px}.raid8-move .move-class{white-space:normal;flex:none;position:static}.raid8-move-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;font-size:12px;color:#53647d}.raid8-move-numbers span{background:#eef3fa;padding:5px;border-radius:6px;text-align:center}.raid8-move-numbers b{display:block;color:#203958;font-size:15px}.raid8-move-note{font-size:13px!important;line-height:1.65;margin:0!important;color:#536982}.raid8-plan{border:1px solid #d7e2ef;background:#f7f9fc;border-radius:15px;padding:16px;margin:16px 0;min-width:0}.raid8-plan h3{margin:0}.raid8-plan h4{margin:20px 0 8px;font-size:16px}.raid8-assess,.raid8-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}.raid8-assess>div,.raid8-facts>div{background:white;border:1px solid #e1e8f1;border-radius:10px;padding:11px;display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;overflow-wrap:anywhere}.raid8-assess strong{font-size:19px;color:#214e86}.raid8-plan small{color:#62748a}.raid8-hit{font-size:13px;font-weight:700;margin:5px 0;color:#315a8e}.raid8-risk{display:grid;gap:5px}.raid8-risk>div{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));align-items:center;gap:4px;padding:8px;background:white;border-radius:7px;font-size:13px;overflow-wrap:anywhere}.raid8-risk>div>b{text-align:center}.raid8-risk .raid8-risk-head{font-size:12px;background:#e9eff7}.raid8-bad{color:#b54043}.raid8-good{color:#08745b}.raid8-meter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 45px;gap:8px;align-items:center;margin:8px 0;font-size:13px}.raid8-meter progress{width:100%;accent-color:#526fba}.raid8-plan summary{cursor:pointer;font-weight:700;padding:10px 0}.guide-entry .raid8-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-entry .raid8-move{padding:10px}.raid8-plan .readable-steps{font-size:15px}.raid8-title{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.raid8-types{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;margin:3px 8px 3px 0}.raid8-types .type{position:static;flex:none}.raid8-plan .paneltop{flex-wrap:wrap}.raid8-plan .paneltop h3{font-size:17px}
 @media(max-width:700px){.raid8-grid,.guide-entry .raid8-grid{grid-template-columns:1fr}.raid8-plan{padding:12px}.raid8-move>strong{font-size:17px}.raid8-move-note{font-size:14px!important}.raid8-assess strong{font-size:16px}.raid8-plan .readable-steps{font-size:15px}.raid8-risk>div{font-size:12px;padding:7px}.raid8-risk .raid8-risk-head{font-size:11px}}
+
+
+/* V1.2.9 · 本机候选池／队伍工作台，不改变原“我的六只”与旧数据 */
+.roster-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+.roster-add-row{display:flex;gap:9px;align-items:center}.roster-add-row input{flex:1}
+.roster-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0}
+.roster-card{border:1px solid #d8e2f0;border-radius:14px;padding:12px;background:#f9fbfe;min-width:0}
+.roster-head{display:flex;gap:10px;align-items:center}.roster-head .pokemon-figure{width:58px;height:58px;min-width:58px;border-radius:11px}.roster-head .pokemon-figure img{max-width:55px;max-height:55px}
+.roster-title{font-size:16px;font-weight:800;color:#1d3b62;overflow-wrap:anywhere}.roster-card label{font-size:13px;color:#466080}
+.roster-card .roster-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.roster-card select,.roster-card input{font-size:14px;padding:9px;min-height:40px}
+.roster-card details{margin-top:8px}.roster-card summary{font-size:13px;color:#315ba1;cursor:pointer;min-height:32px;padding-top:7px}
+.roster-card.inactive{opacity:.55}.roster-status{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.roster-plan{border:1px solid #dae4f0;border-radius:16px;padding:17px;margin:13px 0;background:#fff}
+.roster-plan h3{font-size:20px;color:#203e62;margin:0 0 7px}.roster-chips{display:flex;gap:7px;flex-wrap:wrap}
+.roster-members{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+.roster-member{padding:11px;border:1px solid #e0e8f2;border-radius:10px;min-width:0;background:#f9fbfd}
+.roster-member b{font-size:15px}.roster-member small{display:block;color:#62758d;line-height:1.5;margin-top:4px}
+.roster-member details{margin-top:8px}.roster-member summary{cursor:pointer;color:#315ba1;font-size:13px}
+.roster-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.roster-hint{font-size:13px;color:#60748f;line-height:1.7}
+@media(max-width:830px){.roster-grid,.roster-members,.roster-controls{grid-template-columns:1fr}.roster-card{padding:13px}.roster-plan{padding:14px}.roster-card input,.roster-card select{min-height:44px}}
 
 </style>
 </head>
@@ -1845,6 +1866,86 @@ function teamMoveHints(names,mode='story'){
  });
 }
 
+
+// ------- owned_roster_v129.js -------
+// 本机手动声明的“已拥有候选池”，不假定账户或 Switch 盒子已经同步。
+const ROSTER_STORAGE_KEY='sv-guide-owned-roster-v1';
+const ROSTER_LIMIT=60;
+function rosterDefault(){return {schema:1,entries:[],mode:'story',count:3,tera:'dragon',results:[],generatedAt:''};}
+function rosterSafeRecord(x){
+ if(!x||typeof x!=='object'||typeof x.en!=='string'||!x.en||!/^[a-z0-9-]+$/.test(x.en))return null;
+ return {id:String(x.id||'').slice(0,70)||'r-'+x.en,en:x.en,zh:String(x.zh||x.en).slice(0,40),nickname:String(x.nickname||'').slice(0,28),active:x.active!==false,ready:x.ready===true,tera:TYPE_NAME[x.tera]?x.tera:'none',ability:String(x.ability||'').slice(0,70),nature:String(x.nature||'').slice(0,40),item:String(x.item||'').slice(0,40)};
+}
+function loadRoster(){try{const raw=JSON.parse(localStorage.getItem(ROSTER_STORAGE_KEY)||'null');if(raw?.schema!==1||!Array.isArray(raw.entries))return rosterDefault();const entries=raw.entries.map(rosterSafeRecord).filter(Boolean).slice(0,ROSTER_LIMIT);const uniqueEntries=entries.filter((r,i)=>entries.findIndex(x=>x.en===r.en)===i);return {schema:1,entries:uniqueEntries,mode:raw.mode==='raid'?'raid':'story',count:[1,2,3].includes(Number(raw.count))?Number(raw.count):3,tera:TYPE_NAME[raw.tera]?raw.tera:'dragon',results:Array.isArray(raw.results)?raw.results.slice(0,3):[],generatedAt:String(raw.generatedAt||'')};}catch{return rosterDefault();}}
+let roster=loadRoster();
+function rosterSave(){try{localStorage.setItem(ROSTER_STORAGE_KEY,JSON.stringify(roster));return true;}catch{state.status='本设备存储空间不足，候选名单未能保存。建议立即导出JSON备份。';state.statusError=true;return false;}}
+function rosterInvalidate(){roster.results=[];roster.generatedAt='';rosterSave();}
+function rosterFindPokemon(r){const p=localPokemon(r.en)||TEAM_BY_NAME.get(r.zh);return p?.types?.length&&p?.stats?.length===6?p:null;}
+function rosterAdd(names){let added=0,repeat=0,notFound=[];for(const raw of names){const q=String(raw||'').trim();if(!q)continue;const p=localPokemon(q);if(!p){notFound.push(q);continue;}if(roster.entries.some(e=>e.en===p.en)){repeat++;continue;}if(roster.entries.length>=ROSTER_LIMIT){notFound.push(q+'（达到上限）');continue;}roster.entries.push({id:'r'+Date.now().toString(36)+String(roster.entries.length).padStart(2,'0'),en:p.en,zh:p.zh,nickname:'',active:true,ready:false,tera:'none',ability:'',nature:'',item:''});registerTeamPokemon(p);added++;}
+ if(added)rosterInvalidate();return {added,repeat,notFound};}
+function rosterCandidates(){return roster.entries.filter(x=>x.active).map(x=>({record:x,p:rosterFindPokemon(x)})).filter(x=>{if(x.p)registerTeamPokemon(x.p);return Boolean(x.p);});}
+const rosterBuildCache=new Map();
+function rosterHasPlan(p,mode){const key=p.en+'|'+mode+'|'+Boolean(getSVSnapshot());if(!rosterBuildCache.has(key))rosterBuildCache.set(key,tacticBuilds(p,mode).builds.length>0);return rosterBuildCache.get(key);}
+function rosterStoryScore(xs,variant){
+ const ps=xs.map(x=>x.p),names=ps.map(p=>p.zh),model=teamSnapshot(names,'story');
+ const coverage=cover(model),weak=penalty(model),types=new Set(ps.flatMap(p=>p.types)).size,trained=xs.filter(x=>x.record.ready).length;
+ const phys=ps.filter(p=>p.stats[1]>=p.stats[3]+15).length,spa=ps.filter(p=>p.stats[3]>=p.stats[1]+15).length;
+ const speedy=ps.filter(p=>p.stats[5]>=100).length,bulk=ps.reduce((s,p)=>s+(p.stats[0]+p.stats[2]+p.stats[4])/3,0)/Math.max(1,ps.length);
+ const attack=ps.reduce((s,p)=>s+Math.max(p.stats[1],p.stats[3]),0)/Math.max(1,ps.length);
+ const verified=ps.filter(p=>rosterHasPlan(p,'story')).length;
+ const base=coverage/18*30+Math.max(0,22-weak*2)+Math.min(12,types*1.7)+(phys&&spa?10:0)+(speedy?5:0)+trained/Math.max(1,ps.length)*8+verified/Math.max(1,ps.length)*8;
+ const extra=variant==='speed'?Math.min(15,ps.reduce((a,p)=>a+p.stats[5],0)/Math.max(1,ps.length)/9)+attack/35:variant==='wall'?Math.min(15,bulk/9)+Math.max(0,10-weak):attack/28+Math.min(8,bulk/20);
+ return Math.max(0,Math.min(100,Math.round(base+extra)));
+}
+function rosterGenerateStory(){const c=rosterCandidates();if(c.length<6)return {error:'剧情队至少需要6只已勾选且可读取资料的宝可梦。'};const variants=[['balance','均衡通关队'],['speed','高速攻坚队'],['wall','耐久轮换队']];const results=[];
+ for(const [variant,label] of variants.slice(0,roster.count)){
+  let best=null;
+  for(const seed of c.slice().sort((a,b)=>b.p.stats.reduce((v,x)=>v+x,0)-a.p.stats.reduce((v,x)=>v+x,0)).slice(0,Math.min(10,c.length))){
+   let picks=[seed];while(picks.length<6){let candidate=null,bestScore=-Infinity;for(const x of c){if(picks.some(y=>y.record.id===x.record.id))continue;const trial=[...picks,x];const overlap=results.reduce((sum,r)=>sum+Number(r.ids.includes(x.record.id)),0);const score=rosterStoryScore(trial,variant)-overlap*3;if(score>bestScore){bestScore=score;candidate=x;}}
+    if(!candidate)break;picks.push(candidate);}
+   if(picks.length!==6)continue;
+   const score=rosterStoryScore(picks,variant),overlap=results.reduce((sum,r)=>sum+picks.filter(x=>r.ids.includes(x.record.id)).length,0);
+   const quality=score-overlap*2;if(!best||quality>best.quality)best={label,mode:'story',ids:picks.map(x=>x.record.id),score,quality};
+  }
+  if(best)results.push(best);
+ }
+ return {results};
+}
+function rosterRaidSuitability(x,variant,target){const p=x.p,rs=x.record;
+ const best=Math.max(...p.types.map(t=>typeFactor(t,[target])));const atk=p.stats[1],spa=p.stats[3],def=(p.stats[0]+p.stats[2]+p.stats[4])/3;
+ const b=tacticBuilds(p,'raid').builds;const validated=b.some(k=>k.moves.length===4);
+ const aligned=variant==='physical'?atk:variant==='special'?spa:def;
+ // 仅按已知类型及基础统计初筛：不宣称知道首领招式或攻击阈值。
+ const value=best>=2?26:best===0?-30:best<1?-8:0;
+ const score=Math.round(32+value+Math.min(18,aligned/8)+(validated?8:0)+(rs.ready?8:0)+(variant==='support'&&b.some(k=>k.moves.some(m=>['reflect','light-screen','helping-hand','drain-punch','recover'].includes(m)))?9:0));
+ return Math.max(0,Math.min(100,score));
+}
+function rosterGenerateRaid(){const c=rosterCandidates();if(!c.length)return {error:'请先勾选至少1只已拥有的宝可梦。'};const variants=[['physical','物理输出备选'],['special','特殊输出备选'],['support','续航与辅助备选']];const results=[];
+ for(const [variant,label] of variants.slice(0,roster.count)){
+  const chosen=c.map(x=>({x,s:rosterRaidSuitability(x,variant,roster.tera)})).sort((a,b)=>b.s-a.s||(a.x.p.id-b.x.p.id)).slice(0,Math.min(5,c.length));
+  results.push({label,mode:'raid',ids:chosen.map(x=>x.x.record.id),score:chosen[0]?.s||0,variant});
+ }
+ return {results};
+}
+function rosterMoveNames(b,p){return b?.moves?.length===4?b.moves.map(id=>tacticMeta(id,p)?.zh||id):[];}
+function rosterPreviewBuild(x,mode){const p=x.p,b=tacticBuilds(p,mode).builds[0]||null;if(!b)return '<p class="help">本形态尚无可验证的完整四招候选，请进入培养页面核对学习途径；不自动凑招。</p>';
+ const names=rosterMoveNames(b,p),record=x.record;const ability=record.ability||b.ability;const nature=record.nature||b.nature;const t=record.tera!=='none'?record.tera:b.tera;
+ return `<p><b>四招建议：</b>${names.map(escapeHTML).join('／')}<br><b>推荐特性：</b>${escapeHTML(tacticAbilityName(b.ability))}${record.ability?' · 已登记：'+escapeHTML(tacticAbilityName(record.ability)):''}<br><b>推荐性格：</b>${escapeHTML(natureRecord(b.nature)[1])}${record.nature?' · 已登记：'+escapeHTML(natureRecord(record.nature)[1]):''}<br><b>推荐太晶：</b>${badgeType(b.tera)}${record.tera!=='none'?' · 已登记：'+badgeType(record.tera):''}<br><b>推荐道具：</b>${escapeHTML(b.item)}${record.item?' · 已携带：'+escapeHTML(record.item):''}<br><b>推荐努力值：</b>${Object.entries(b.ev).map(([k,v])=>STAT_NAMES[k]+v).join('／')}</p><p class="help">${b.auto?'规则生成，未实战审核。':'已有精选方案，具体合法性与获取途径仍需核对。'} ${escapeHTML(b.caution)}</p>`;}
+function renderRosterLab(){const entries=roster.entries,active=rosterCandidates(),verifiedCount=active.length;
+ const rows=entries.map((r,i)=>{const p=rosterFindPokemon(r);return `<div class="roster-card ${r.active?'':'inactive'}"><div class="roster-head">${p?specimenArt(p):''}<div style="min-width:0;flex:1"><div class="roster-title">${escapeHTML(r.nickname||r.zh)}</div><div class="small muted">${escapeHTML(r.zh)} · ${p?'#'+String(p.id).padStart(4,'0'):'资料未加载'} ${p?typeText(p.types):''}</div></div><button class="btn small subtle" data-action="roster-delete" data-id="${escapeHTML(r.id)}">移除</button></div><div class="roster-status"><label class="checklabel"><input type="checkbox" data-roster-field="active" data-id="${escapeHTML(r.id)}" ${r.active?'checked':''}>参与组队</label><label class="checklabel"><input type="checkbox" data-roster-field="ready" data-id="${escapeHTML(r.id)}" ${r.ready?'checked':''}>已培养可用</label></div><details><summary>登记我的个体配置（可选）</summary><div class="roster-fields"><div><label>备注名</label><input data-roster-field="nickname" data-id="${escapeHTML(r.id)}" value="${escapeHTML(r.nickname)}" maxlength="28" placeholder="例如：物攻型"></div><div><label>实际太晶</label><select data-roster-field="tera" data-id="${escapeHTML(r.id)}"><option value="none">未登记</option>${TYPES.map(([t,n])=>`<option value="${t}" ${r.tera===t?'selected':''}>${n}</option>`).join('')}</select></div><div><label>实际特性</label><select data-roster-field="ability" data-id="${escapeHTML(r.id)}"><option value="">未登记</option>${(p?.abilities||[]).map(a=>`<option value="${escapeHTML(a)}" ${r.ability===a?'selected':''}>${escapeHTML(tacticAbilityName(a))}</option>`).join('')}</select></div><div><label>实际性格／薄荷修正</label><select data-roster-field="nature" data-id="${escapeHTML(r.id)}"><option value="">未登记</option>${NATURES.map(n=>`<option value="${n[0]}" ${r.nature===n[0]?'selected':''}>${n[1]}</option>`).join('')}</select></div><div style="grid-column:1/-1"><label>已携带道具（仅记录，不自动装备）</label><input data-roster-field="item" data-id="${escapeHTML(r.id)}" value="${escapeHTML(r.item)}" maxlength="40" placeholder="如：贝壳之铃"></div></div></details></div>`;}).join('');
+ const renderResult=(r,i)=>{const xs=r.ids.map(id=>{const record=entries.find(x=>x.id===id);return record?{record,p:rosterFindPokemon(record)}:null;}).filter(x=>x?.p);const model=r.mode==='story'?teamSnapshot(xs.map(x=>x.p.zh),'story'):null;
+ return `<div class="roster-plan"><div class="paneltop"><h3>方案${i+1} · ${escapeHTML(r.label)}</h3><span class="tag info">${r.mode==='raid'?'候选适配初筛':'队伍协同初筛'} ${r.score}/100</span></div><p class="roster-hint">${r.mode==='story'?'六只作为一支剧情队。共同弱点'+model.summary.weakClusters.length+'种；理论本系克制覆盖'+cover(model)+'/18，未验证具体招式。':'面向'+TYPE_NAME[roster.tera]+'太晶目标的培养备选排行；每次团体战只派出其中一只自己的宝可梦，非五只一起上阵。未建模首领的招式、特性、护盾和伤害。'}</p><div class="roster-members">${xs.map((x,j)=>`<div class="roster-member"><b>${r.mode==='raid'&&j===0?'首选 · ':''}${escapeHTML(x.record.nickname||x.p.zh)}</b><small>${escapeHTML(x.p.types.map(t=>TYPE_NAME[t]).join('＋'))} · ${x.record.ready?'已培养':'待培养'} · ${r.mode==='raid'?'备选成员':'队伍成员'}</small><details><summary>四招、特性、性格、道具建议</summary>${rosterPreviewBuild(x,r.mode)}</details><button class="btn small subtle" data-action="roster-train" data-en="${escapeHTML(x.p.en)}" data-mode="${r.mode}">前往详细培养</button></div>`).join('')}</div>${r.mode==='story'?`<button class="btn small" data-action="roster-use-team" data-index="${i}">导入现有“我的六只”进一步分析</button>`:`<button class="btn small subtle" data-action="roster-open-raid">进入七星首领专项评估</button>`}<p class="help">评分仅比较当前已选候选及该用途，非胜率和全游戏实力排名。个体值、特性触发、真实招式学习情况需再次确认。</p></div>`;};
+ return `<div class="panel" id="owned-roster"><div class="paneltop"><h2>我的宝可梦候选池 · 智能组队</h2><span class="tag info">${entries.length}只已登记 · ${verifiedCount}只参与</span></div><p class="help">只登记你<strong>游戏中实际拥有</strong>的宝可梦。可长期保存、多选勾选、移除、修改实际太晶和特性。候选池与旧“我的六只”分开保存，不会覆盖旧队伍。</p>
+ <div class="roster-add-row"><div class="search-wrap" style="flex:1"><input id="roster-query" class="roster-lookup" type="search" autocomplete="off" placeholder="搜索中文名称、英文或编号后加入"><div id="roster-suggest" class="suggestions hidden"></div></div><button class="btn" data-action="roster-add">加入</button></div>
+ <div class="roster-toolbar"><button class="btn small subtle" data-action="roster-import-six">从现有“我的六只”复制</button><button class="btn small subtle" data-action="roster-export">导出名单JSON</button><button class="btn small subtle" data-action="roster-trigger-import">导入备份JSON</button><input id="roster-import-file" class="hidden" type="file" accept=".json,application/json"/><span class="tiny muted">建议先登记约20只 · 最多60只</span></div>
+ <details><summary>一次粘贴多只名称（每行一只或用顿号、逗号分隔）</summary><textarea id="roster-bulk" rows="4" style="width:100%;padding:10px;border:1px solid #d9e2ef;border-radius:10px" placeholder="弃世猴\n烈咬陆鲨\n仙子伊布"></textarea><button class="btn small" data-action="roster-bulk-add">批量加入</button></details>
+ ${entries.length?`<div class="roster-grid">${rows}</div>`:'<div class="tip-block">当前候选池为空。请添加自己真正拥有的宝可梦，或从现有“我的六只”复制后自行检查；程序不会自动把推荐榜视为你的收藏。</div>'}
+ <div class="divider"></div><h3>生成1—3套用途不同的方案</h3><div class="roster-controls"><div class="field"><label>使用场景</label><select data-roster-config="mode"><option value="story" ${roster.mode==='story'?'selected':''}>剧情／地图探索（每队六只）</option><option value="raid" ${roster.mode==='raid'?'selected':''}>太晶团体战（每次自选一只）</option></select></div><div class="field"><label>方案数量</label><select data-roster-config="count">${[1,2,3].map(n=>`<option value="${n}" ${roster.count===n?'selected':''}>${n}套</option>`).join('')}</select></div>${roster.mode==='raid'?`<div class="field"><label>目标首领的太晶属性（仅属性初筛）</label><select data-roster-config="tera">${TYPES.map(([id,zh])=>`<option value="${id}" ${roster.tera===id?'selected':''}>${zh}</option>`).join('')}</select></div>`:''}</div><div class="roster-toolbar"><button class="btn" data-action="roster-generate">从已勾选的宝可梦生成方案</button><span class="roster-hint">${roster.mode==='story'?'均衡／高速／耐久方案':'物理／特殊／续航辅助备选'}</span></div>
+ ${roster.results.length?`<h3>已生成方案</h3>${roster.results.map(renderResult).join('')}`:'<p class="help">尚未生成，或名单修改后需重新计算。旧方案不因手动改动而伪装成最新结果。</p>'}
+ <p class="help">资料只保存在此设备的浏览器存储；清理网站数据可能丢失，跨iPhone、iPad和Windows请通过JSON文件手动导入。没有连接游戏存档。基于本作基础属性和已录入招式进行启发式建议，不把推算当作实测胜率。</p></div>`;
+}
+function rosterSuggest(text){const el=$('#roster-suggest');if(!el)return;const list=matchingPokemon(text).slice(0,10);if(!text.trim()){el.classList.add('hidden');return;}el.innerHTML=list.length?list.map(p=>`<button class="suggestion" data-action="roster-pick" data-name="${escapeHTML(p.zh)}"><span>${escapeHTML(p.zh)}</span><span>#${p.id}</span></button>`).join(''):'<div class="suggestion muted">没有本地匹配，请尝试完整中文名或编号。</div>';el.classList.remove('hidden');}
+
 // ------- item_locations.js -------
 // 《宝可梦 朱／紫》精选道具与功能地点备查。每条提供可核实的公开参考网址。
 // 非全量地图、无掉落保证；不把概率奖励描述为必得，也不把交换限定道具称为同版本可直接兑换。
@@ -2921,7 +3022,7 @@ function renderGenericTrainingMoves(){
  const support=moves.filter(m=>m.category==='status').sort((a,b)=>Number(!!TACTIC_MOVES[b.id])-Number(!!TACTIC_MOVES[a.id])).slice(0,12);
  return renderTactics(p,state.mode)+`<details class="tactic-library"><summary>展开其他招式资料（${moves.length}条当前学习索引；仅展示部分）</summary><p class="help">这些不是同一套配招；每套方案只能选四个招式。优先看有机制说明的条目。</p><div class="move-list">${primary.map(m=>moveTile(m,null)).join('')||'<p class="help">暂无对应记录</p>'}</div><h3>变化招式资料</h3><div class="move-list">${support.map(m=>moveTile(m,null)).join('')||'<p class="help">暂无对应记录</p>'}</div><button class="btn small subtle" data-action="sync-moves">联网同步招式参数（可选）</button></details>`;
 }
-const APP_VERSION='1.2.8';
+const APP_VERSION='1.2.9';
 function materialCard(m){
  const current=state.selectedMaterial===m.id;
  const tms=recipesUsing(m.id);
@@ -3019,6 +3120,7 @@ function renderRecommendations(){
  <div class="panel" id="recommend-list"><div class="paneltop"><h2>03 / ${state.recType==='all'?'分场景培养推荐':TYPE_NAME[state.recType]+'属性推荐序列'}</h2><span class="tag">${mode==='story'?'通关配置':'团体战配置'}</span></div>
  ${picked.length?`<p class="rank-context">按本工具已核实的精选配置排序：优先培养 → 值得培养 → 针对性培养。<b>这是场景推荐顺序，不是全游戏排名或实时胜率。</b></p><div class="rec-list">${shown.map((b,i)=>recCard(b,i)).join('')}</div>${!state.recShowAll&&picked.length>10?`<button class="btn subtle block rec-more" data-action="rec-more">展开全部 ${picked.length} 套推荐</button>`:''}`:'<div class="tip-block">这一筛选下还没有经过核实的精选培养方案；不代表这种属性或体系没有强力宝可梦。可更换属性、定位或场景。</div>'}
  <p class="help" style="margin-top:15px">招式是本地精选图鉴中已记录的候选搭配，尚不是逐只完成全量《朱／紫》合法学习条件审计；部分方案只列出3招。道具、特性和太晶类型是不同用途的选项，不能当作同时拥有。请按实际版本、形态和队伍核对。</p></div>
+ ${renderRosterLab()}
  ${renderMyTeam()}
  <div class="panel"><div class="paneltop"><h2>03 / 组队模板</h2><span class="tag success">按用途选择</span></div>
  <p class="help">${mode==='raid'?'团体战的四只宝可梦是备用培养池：一次挑战要选适合该首领的一只（多人联机可协调不同职责），不是四只一起上场。':'主线战斗可携带六只宝可梦，组队要看攻击覆盖、换人和共同弱点，而不只看种族值总和。'}</p>
@@ -3436,13 +3538,13 @@ function render(){
   counter:[['counter','战斗分析','back-counter'],['crystal','太晶矿','show-crystal'],['raid','团体战打法','show-raid-advisor'],['type-guide','属性克制','show-type-guide']],
   dex:[['dex','宝可梦图鉴','show-dex'],['breed','繁殖蛋群','show-breed'],['specialEvo','特殊进化','show-special-evo']],
   train:[['train','努力值训练','show-training'],['natureGuide','性格与薄荷','show-nature-guide'],['recommend','培养推荐','show-recommend']],
-  recommend:[['recommend','属性推荐榜','show-recommend'],['team-anchor','我的六只','my-team-focus']],
+  recommend:[['recommend','属性推荐榜','show-recommend'],['roster-anchor','候选池组队','roster-focus'],['team-anchor','我的六只','my-team-focus']],
   materials:[['materials','材料','show-materials'],['items','获取地点','show-items'],['encyclopedia','招式／特性／道具','show-encyclopedia'],['combo','组合模拟','show-combo'],['about','更新','show-reference']]
  };
  const quickNav=`<nav class="subnav-tabs" aria-label="当前类别快速入口">${(quickLinks[group]||[]).map(([id,n,action])=>`<button type="button" data-action="${action}" class="${state.tab===id?'active':''}">${n}</button>`).join('')}</nav>`;
  const content=state.tab==='raid'?renderRaidAdvisor():state.tab==='specialEvo'?renderSpecialEvolutions():state.tab==='combo'?renderComboSimulator():state.tab==='encyclopedia'?renderReferenceEncyclopedia():state.tab==='items'?renderItemFinder():state.tab==='recommend'?renderRecommendations():state.tab==='type-guide'?renderTypeGuide():state.tab==='materials'?renderMaterials():state.tab==='crystal'?renderCrystalGuide():state.tab==='counter'?renderCounter():state.tab==='dex'?renderDex():state.tab==='train'?renderTraining():state.tab==='natureGuide'?renderNatureGuide():state.tab==='breed'?renderBreeding():renderAbout();
  $('#app').innerHTML=`<div class="shell"><header class="topbar"><div class="topline"><div class="appmark"></div><div><div class="brand">太晶战术图鉴</div><div class="subbrand">《宝可梦 朱／紫》 · 随身战术助手</div></div><span class="version">iPhone V${APP_VERSION}</span><div class="header-controls"><span class="offline-caption">✓ 常用查询可离线使用</span><button class="font-switch" data-action="font-toggle" aria-label="切换文字大小">${state.fontLarge?'A− 恢复字号':'A+ 放大文字'}</button></div></div></header>
- <div class="mainlayout"><aside class="sidebar"><div class="sidebar-label">常用功能</div>${menu.map(([id,ic,name])=>`<button class="navbtn ${group===id?'active':''}" data-tab="${id}"><span class="navico">${ic}</span>${name}</button>`).join('')}<div class="sidebox"><b>选择任务，而不是先选工具</b><p>想打赢对手→怎么打；想选队伍→推荐与队伍；材料／道具去哪儿→查资料。</p></div></aside>
+ <div class="mainlayout"><aside class="sidebar"><div class="sidebar-label">常用功能</div>${menu.map(([id,ic,name])=>`<button class="navbtn ${group===id?'active':''}" data-tab="${id}"><span class="navico">${ic}</span>${name}</button>`).join('')}<div class="sidebox"><b>选择任务，而不是先选工具</b><p>想打赢对手→怎么打；想从已有宝可梦组队→推荐与队伍的候选池；材料／道具去哪儿→查资料。</p></div></aside>
  <main class="content">${quickNav}${content}<div class="status"><span class="dot"></span><span>属性规则可离线计算 · 专项数据与结论均标注覆盖范围</span></div><footer class="footer">非官方个人学习工具。未核实的游戏资料不做确定性判断。</footer></main></div>
  <nav class="bottomnav">${menu.map(([id,ic,name])=>`<button class="${group===id?'active':''}" data-tab="${id}"><span>${ic}</span>${name}</button>`).join('')}</nav></div>`;
  persist();
@@ -3587,6 +3689,23 @@ document.addEventListener('click',async event=>{
  if(a==='item-select'){state.itemSelected=btn.dataset.id;render();document.querySelector('.item-detail')?.scrollIntoView?.({behavior:'smooth',block:'start'});return;}
  if(a==='item-to-material'){state.selectedMaterial=btn.dataset.id;state.materialQuery=getMaterial(btn.dataset.id)?.name||'';state.materialTarget=getMaterial(btn.dataset.id)?.tradeFor?.quantity||3;state.tab='materials';render();window.scrollTo({top:0,behavior:'auto'});return;}
  if(a==='item-open-from-material'){const item=getItemGuide(btn.dataset.id);if(item){state.itemSelected=item.id;state.itemQuery=item.name;state.itemRegion='全部';state.itemCategory='全部';state.tab='items';render();window.scrollTo({top:0,behavior:'auto'});}return;}
+
+ if(a==='roster-focus'){state.tab='recommend';render();document.getElementById('owned-roster')?.scrollIntoView({behavior:'smooth',block:'start'});return;}
+ if(a==='roster-pick'||a==='roster-add'||a==='roster-bulk-add'){
+  const list=a==='roster-pick'?[btn.dataset.name]:a==='roster-add'?[String($('#roster-query')?.value||'').trim()]:String($('#roster-bulk')?.value||'').split(/[\n\r,，、;；]+/).map(s=>s.trim()).filter(Boolean);
+  const r=rosterAdd(list);state.status=`已新增${r.added}只；重复${r.repeat}只。`+(r.notFound.length?'未匹配：'+r.notFound.slice(0,8).join('、'):'');state.statusError=Boolean(r.notFound.length);render();return;
+ }
+ if(a==='roster-import-six'){
+  if(!window.confirm('将目前“我的六只”的名称复制到已拥有候选池，请自行确认每一只确实已捕获。已有候选不会删除。是否继续？'))return;
+  const r=rosterAdd(state.myTeamSlots.filter(Boolean));state.status=`已复制${r.added}只（重复${r.repeat}只）。`;state.statusError=false;render();return;
+ }
+ if(a==='roster-delete'){roster.entries=roster.entries.filter(e=>e.id!==btn.dataset.id);rosterInvalidate();render();return;}
+ if(a==='roster-generate'){const r=roster.mode==='raid'?rosterGenerateRaid():rosterGenerateStory();if(r.error){state.status=r.error;state.statusError=true;}else{roster.results=r.results;roster.generatedAt=new Date().toISOString();rosterSave();state.status='已从当前勾选候选池生成'+roster.results.length+'套方案；并保存在本设备。';state.statusError=false;}render();document.getElementById('owned-roster')?.scrollIntoView({behavior:'smooth',block:'start'});return;}
+ if(a==='roster-use-team'){const r=roster.results[Number(btn.dataset.index)];if(r?.mode==='story'){const names=r.ids.map(id=>{const e=roster.entries.find(e=>e.id===id);return e?.zh||'';});state.myTeamSlots=names.slice(0,6);state.myTeamMode='story';render();document.getElementById('my-team')?.scrollIntoView({behavior:'smooth',block:'start'});}return;}
+ if(a==='roster-train'){const p=localPokemon(btn.dataset.en);if(p){state.own=p;state.ownQuery=p.zh;state.mode=btn.dataset.mode==='raid'?'raid':'story';state.tab='train';state.status='已带入宝可梦。请核对实际性格、努力值和招式，推荐不会自动写入游戏。';state.statusError=false;render();window.scrollTo({top:0});}return;}
+ if(a==='roster-open-raid'){state.raidStars='7';state.tab='raid';render();window.scrollTo({top:0});return;}
+ if(a==='roster-export'){const payload=JSON.stringify(roster,null,2);const blob=new Blob([payload],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download='太晶图鉴_已拥有宝可梦候选池.json';document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),3000);return;}
+ if(a==='roster-trigger-import'){$('#roster-import-file')?.click();return;}
  if(a==='my-team-mode'){state.myTeamMode=btn.dataset.value==='raid'?'raid':'story';render();return;}
  if(a==='my-team-clear'){state.myTeamSlots=Array(6).fill('');render();return;}
  if(a==='my-team-template'){const t=CURATED_TEAMS.find(t=>t.id===btn.dataset.id);if(t){state.myTeamSlots=t.members.slice(0,6);state.myTeamMode=t.mode;render();}return;}
@@ -3719,6 +3838,7 @@ document.addEventListener('click',async event=>{
 document.addEventListener('input',event=>{
  // Wait until Chinese/Japanese IME has committed the character on iOS.
  if(event.isComposing)return;
+ if(event.target.classList?.contains('roster-lookup')){rosterSuggest(event.target.value);return;}
  const teamInput=event.target.closest('.team-lookup');if(teamInput){showTeamSuggestions(Number(teamInput.dataset.teamQuery),teamInput.value);return;}
  const inp=event.target.closest('.pk-search');if(!inp)return;
  const kind=inp.dataset.search;
@@ -3728,17 +3848,26 @@ document.addEventListener('input',event=>{
 document.addEventListener('compositionend',event=>{
  const inp=event.target.closest('.pk-search');
  if(inp)showSuggestions(inp.dataset.search,inp.value);
+ if(event.target.classList?.contains('roster-lookup'))rosterSuggest(event.target.value);
  const team=event.target.closest('.team-lookup');
  if(team)showTeamSuggestions(Number(team.dataset.teamQuery),team.value);
 });
 document.addEventListener('keydown',async event=>{
  if(event.isComposing||event.keyCode===229)return;
+ if(event.target.id==='roster-query'&&event.key==='Enter'){event.preventDefault();document.querySelector('[data-action=roster-add]')?.click();return;}
  if(event.target.id==='raid8-search'&&event.key==='Enter'){event.preventDefault();document.querySelector('[data-action=raid8-search]')?.click();return;}
  const inp=event.target.closest('.pk-search');if(event.target.id==='breed-partner-filter'&&event.key==='Enter'){event.preventDefault();state.breedPartnerFilter=event.target.value.trim();render();return;}if(event.target.classList?.contains('team-lookup')&&event.key==='Enter'){event.preventDefault();await lookupTeamSlot(Number(event.target.dataset.teamQuery),event.target.value);return;}if(event.target.id==='raid-boss-search'&&event.key==='Enter'){event.preventDefault();document.querySelector('[data-action=raid-boss-lookup]')?.click();return;}if(event.target.id==='evo-search'&&event.key==='Enter'){event.preventDefault();state.evoQuery=event.target.value.trim();state.evoMore=false;render();return;}if(event.target.id==='ref-search'&&event.key==='Enter'){event.preventDefault();state.refQuery=event.target.value.trim();state.refSelected='';state.refExpanded=false;render();return;}if(event.target.id==='item-search'&&event.key==='Enter'){event.preventDefault();state.itemQuery=event.target.value.trim();state.itemSelected=searchItemGuides(state.itemQuery,state.itemCategory,state.itemRegion)[0]?.id||'';render();return;}if(event.target.id==='material-search'&&event.key==='Enter'){event.preventDefault();state.materialQuery=event.target.value.trim();const found=searchMaterials(state.materialQuery);state.selectedMaterial=found.materials[0]?.id||'';state.materialTarget=getMaterial(state.selectedMaterial)?.tradeFor?.quantity||3;render();return;}if(event.target.id==='move-search'&&event.key==='Enter'){event.preventDefault();state.moveQuery=event.target.value;state.selectedMove=findMove(state.moveQuery)?.id||'';render();return;}if(inp&&event.key==='Enter'){event.preventDefault();await lookup(inp.dataset.search);}
  if(inp&&event.key==='Escape'){const box=$('#suggest-'+inp.dataset.search);box?.classList.add('hidden');}
 });
-document.addEventListener('change',event=>{
+document.addEventListener('change',async event=>{
  const el=event.target;
+ if(el.id==='roster-import-file'){
+  const file=el.files?.[0];if(!file)return;if(file.size>2000000){state.status='文件超过2MB，已拒绝导入。';state.statusError=true;render();return;}
+  try{const raw=JSON.parse(await file.text());if(raw.schema!==1||!Array.isArray(raw.entries))throw new Error('JSON版本或格式不匹配');const entries=raw.entries.map(rosterSafeRecord).filter(Boolean).slice(0,ROSTER_LIMIT);if(!entries.length)throw new Error('没有有效候选记录');if(!window.confirm(`导入将替换当前${roster.entries.length}条候选，读取到${entries.length}条。请确认已有备份。`))return;roster=rosterDefault();roster.entries=entries.filter((x,i)=>entries.findIndex(y=>y.en===x.en)===i);rosterSave();state.status=`已导入${roster.entries.length}只候选。`;state.statusError=false;}
+  catch(e){state.status='导入失败：'+String(e.message||e);state.statusError=true;}render();return;
+ }
+ if(el.dataset.rosterField){const entry=roster.entries.find(x=>x.id===el.dataset.id);if(entry){const field=el.dataset.rosterField;const val=['active','ready'].includes(field)?el.checked:el.value;const editing=Boolean(el.closest('details'));if(['nickname','active','ready','tera','ability','nature','item'].includes(field)){entry[field]=val;rosterInvalidate();}render();if(editing){const cards=[...document.querySelectorAll('.roster-card')];const card=cards.find(c=>c.querySelector('[data-roster-field="active"]')?.dataset.id===entry.id);card?.querySelector('details')?.setAttribute('open','');}}return;}
+ if(el.dataset.rosterConfig){const k=el.dataset.rosterConfig;if(k==='mode')roster.mode=el.value==='raid'?'raid':'story';if(k==='count')roster.count=Math.max(1,Math.min(3,Number(el.value)||1));if(k==='tera'&&TYPE_NAME[el.value])roster.tera=el.value;rosterInvalidate();render();return;}
  if(el.dataset.tacticKey){const ids=el.dataset.tacticIds.split(',');const i=Number(el.dataset.tacticSlot);if(ids.length===4&&i>=0&&i<4&&!ids.some((id,j)=>j!==i&&id===el.value)){ids[i]=el.value;tacticSwapCache[el.dataset.tacticKey]=ids;render();}return;}
  if(el.dataset.teamSlot!==undefined){const slot=Number(el.dataset.teamSlot);if(Number.isInteger(slot)&&slot>=0&&slot<6){state.myTeamSlots[slot]=el.value;render();}return;}
  if(el.dataset.field){
